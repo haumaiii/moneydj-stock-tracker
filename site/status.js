@@ -1,1 +1,1 @@
-const updateStatus={"checkedAt": "2026-12-25T00:40:07.768357+08:00", "ok": true};
+const updateStatus={"checkedAt": "2026-12-25T01:50:39.849158+08:00", "ok": false};
